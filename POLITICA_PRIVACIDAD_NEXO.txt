@@ -6,7 +6,7 @@ Identificador de paquete: com.nexo.braingames
 
 1. RESPONSABLE Y ALCANCE
 
-Esta política describe las prácticas de privacidad de NEXO – Brain Games para Android (en adelante, “NEXO”). Responsable de la aplicación: [NOMBRE LEGAL DEL DESARROLLADOR O ENTIDAD]. Contacto de privacidad: [CORREO ELECTRÓNICO DE CONTACTO]. Sustituye estos marcadores por datos de contacto reales antes de publicar la política.
+Esta política describe las prácticas de privacidad de NEXO – Brain Games para Android (en adelante, “NEXO”). Responsable de la aplicación: EDINSON LANDAZABAL Contacto de privacidad: edinson.landazabal1@gmail.com 
 
 2. INFORMACIÓN QUE NEXO GUARDA EN EL DISPOSITIVO
 
@@ -46,14 +46,4 @@ Si cambian las funciones o las prácticas de datos de NEXO, se actualizará esta
 
 9. CONTACTO Y SOLICITUDES
 
-Para consultas sobre esta política o sobre privacidad, escribe a: [CORREO ELECTRÓNICO DE CONTACTO]. El responsable indicado en la sección 1 atenderá las solicitudes conforme a las leyes aplicables.
-
-
-INSTRUCCIONES PARA EL DESARROLLADOR — NO INCLUIR EN LA PÁGINA PÚBLICA
-
-1. Sustituye [NOMBRE LEGAL DEL DESARROLLADOR O ENTIDAD] y [CORREO ELECTRÓNICO DE CONTACTO] por datos reales. Revisa que la política describa el AAB que vas a publicar.
-2. Publica el texto de las secciones 1 a 9 como una página web estándar, pública, no editable por el visitante y accesible mundialmente mediante HTTPS. No publiques este archivo TXT o un PDF como sustituto de la página.
-3. Coloca la URL pública final en Google Play Console > Política de privacidad. Enlace de Console proporcionado por el titular:
-https://play.google.com/console/u/0/developers/7890932943841265403/app/4976315841278426515/app-content/privacy-policy
-4. Añade también esa misma URL a un enlace visible de privacidad dentro de NEXO. La aplicación actual todavía necesita ese enlace en Ajustes antes de publicar.
-5. Responde la sección Seguridad de los datos de Play Console según el comportamiento real del AAB final y sus bibliotecas. El hecho de que los datos se almacenen localmente no sustituye la revisión de esa declaración.
+Para consultas sobre esta política o sobre privacidad, escribe a: Edinson.landazabal1@gmail.com El responsable indicado en la sección 1 atenderá las solicitudes conforme a las leyes aplicables.
